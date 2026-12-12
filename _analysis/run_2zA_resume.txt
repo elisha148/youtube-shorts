@@ -1,0 +1,152 @@
+[probe] 🛑 Sovereign God || వినకముందే సమ్మతించమంటున్నాడు, ఎందుకు❓  (69 min, VIZAG BIBLE CHURCH)
+[probe] folder G:\sridhar-shorts\2zAvzE27_qE_sovereign_god_vinakamumdee
+[download] video.mp4 already present
+[download] 1920x1080  01:09:24
+  cached audio: audio.wav
+[model] using gemini-3.5-flash-lite
+  chunk 1/14 00:00:00-00:05:00: 36 segments (cached)
+  chunk 2/14 00:05:00-00:10:00: 44 segments (cached)
+  chunk 3/14 00:10:00-00:15:00: 35 segments (cached)
+  chunk 4/14 00:15:00-00:20:00: 60 segments (cached)
+  chunk 5/14 00:20:00-00:25:00: 64 segments (cached)
+  chunk 6/14 00:25:00-00:30:00: 23 segments (cached)
+  chunk 7/14 00:30:00-00:35:00: 46 segments (cached)
+  chunk 8/14 00:35:00-00:40:00: 28 segments (cached)
+  chunk 9/14 00:40:00-00:45:00: 24 segments (cached)
+      recovered 64 item(s) from a truncated reply
+  chunk 10/14 00:45:00-00:50:00: 61 segments
+      recovered 41 item(s) from a truncated reply
+  chunk 11/14 00:50:00-00:55:00: 40 segments
+  chunk 12/14 00:55:00-01:00:00: 65 segments
+      recovered 53 item(s) from a truncated reply
+  chunk 13/14 01:00:00-01:05:00: 20 segments
+  chunk 14/14 01:05:00-01:09:24: 39 segments
+  transcript complete: 584 segments
+[transcribe] 584 segments
+584 segments, claims complete=True, engine gemini-3.5-flash-lite
+audio 01:09:24, transcript ends 01:09:18
+
+4 unexplained stretch(es), 567s total (13.6% of the recording)
+
+  00:09:11-00:10:00    49.0s  active  69.7%  SPEECH LOST
+  00:27:27-00:30:00   153.0s  active  69.6%  SPEECH LOST
+  00:41:54-00:45:00   186.0s  active  70.4%  SPEECH LOST
+  01:02:01-01:05:00   179.0s  active  72.9%  SPEECH LOST
+
+567s of speech to recover across 4 stretch(es)
+[coverage] 4 stretch(es) of lost speech; recovering
+
+  00:09:10-00:10:01
+      caption window 1/5 0.0-9.8s: 3 sentence(s)
+      caption window 2/5 9.8-22.1s: 5 sentence(s)
+      caption window 3/5 22.1-29.8s: 1 sentence(s)
+      caption window 4/5 29.8-39.5s: 4 sentence(s)
+      caption window 5/5 39.5-51.0s: 3 sentence(s)
+    16 sentence(s)
+
+  00:27:26-00:30:01
+      caption window 1/13 0.0-10.3s: 4 sentence(s)
+      caption window 2/13 10.3-23.7s: 3 sentence(s)
+      caption window 3/13 23.7-35.6s: 2 sentence(s)
+      caption window 4/13 35.6-46.8s: 3 sentence(s)
+      caption window 5/13 46.8-58.0s: 3 sentence(s)
+      caption window 6/13 58.0-71.9s: 3 sentence(s)
+      caption window 7/13 71.9-82.9s: 3 sentence(s)
+      caption window 8/13 82.9-97.1s: 6 sentence(s)
+      caption window 9/13 97.1-106.9s: 2 sentence(s)
+      caption window 10/13 106.9-119.6s: 3 sentence(s)
+      caption window 11/13 119.6-129.8s: 3 sentence(s)
+      caption window 12/13 129.8-143.4s: 3 sentence(s)
+      caption window 13/13 143.4-155.0s: 4 sentence(s)
+    42 sentence(s)
+
+  00:41:53-00:45:01
+      caption window 1/16 0.0-12.0s: 3 sentence(s)
+      caption window 2/16 12.0-22.5s: 2 sentence(s)
+      caption window 3/16 22.5-33.9s: 4 sentence(s)
+      caption window 4/16 33.9-45.3s: 5 sentence(s)
+      caption window 5/16 45.3-57.4s: 3 sentence(s)
+      caption window 6/16 57.4-69.2s: 1 sentence(s)
+      caption window 7/16 69.2-84.0s: 3 sentence(s)
+      caption window 8/16 84.0-95.1s: 3 sentence(s)
+      caption window 9/16 95.1-104.2s: 2 sentence(s)
+      caption window 10/16 104.2-116.5s: 2 sentence(s)
+      caption window 11/16 116.5-128.1s: 3 sentence(s)
+      caption window 12/16 128.1-142.2s: 4 sentence(s)
+      caption window 13/16 142.2-152.6s: 1 sentence(s)
+      caption window 14/16 152.6-166.2s: 3 sentence(s)
+      caption window 15/16 166.2-175.1s: 3 sentence(s)
+      caption window 16/16 175.1-188.0s: 3 sentence(s)
+    45 sentence(s)
+
+  01:02:00-01:05:01
+      caption window 1/16 0.0-10.5s: 3 sentence(s)
+      caption window 2/16 10.5-21.7s: 2 sentence(s)
+      caption window 3/16 21.7-35.2s: 2 sentence(s)
+      caption window 4/16 35.2-46.3s: 1 sentence(s)
+      caption window 5/16 46.3-56.1s: 2 sentence(s)
+      caption window 6/16 56.1-68.9s: 3 sentence(s)
+      caption window 7/16 68.9-78.6s: 2 sentence(s)
+      caption window 8/16 78.6-89.3s: 2 sentence(s)
+      caption window 9/16 89.3-103.1s: 3 sentence(s)
+      caption window 10/16 103.1-112.1s: 1 sentence(s)
+      caption window 11/16 112.1-122.8s: 4 sentence(s)
+      caption window 12/16 122.8-135.1s: 4 sentence(s)
+      caption window 13/16 135.1-145.6s: 4 sentence(s)
+      caption window 14/16 145.6-157.4s: 3 sentence(s)
+      caption window 15/16 157.4-169.0s: 1 sentence(s)
+      caption window 16/16 169.0-181.0s: 3 sentence(s)
+    40 sentence(s)
+
+added 143 segment(s): 584 -> 727
+originals backed up to C:\Users\USER\OneDrive\Documents\desktop\youtube_shorts\_staging\2zAvzE27_qE_sovereign_god_vinakamumdee\_work\recovery\backups\20261029_222109
+727 segments, claims complete=True, engine gemini-3.5-flash-lite
+audio 01:09:24, transcript ends 01:09:18
+
+no unexplained stretch of 30s or more
+[coverage] transcript complete and gap-free: 727 segments
+      recovered 3 item(s) from a truncated reply
+  window 1/5 00:00:00-00:15:00: 2 candidate(s), best score 9
+  window 2/5 00:13:45-00:28:45: 3 candidate(s), best score 9
+  window 3/5 00:27:30-00:42:30: 1 candidate(s), best score 9
+  window 4/5 00:41:15-00:56:15: 0 candidate(s), best score 0
+  window 5/5 00:55:00-01:09:18: 5 candidate(s), best score 10
+[pick] 1. 00:02:45-00:03:08 (24s) score 9.0  ముందు మాట వినాలా? సమ్మతించాలా?
+[pick] 2. 00:15:26-00:15:52 (26s) score 9.0  సృష్టించడం అంటే ఏమిటి?
+[pick] 3. 00:23:07-00:23:41 (34s) score 9.0  ఇంతకీ మీరు ఎక్కడి నుంచి వచ్చారు?
+[pick] 4. 01:06:36-01:07:20 (44s) score 10.0  శ్రమలోనూ చిరునవ్వు చెరగకూడదు
+[pick] 5. 01:08:40-01:09:17 (38s) score 10.0  దేవుని సర్వాధికారానికి లోబడండి
+      caption window 1/2 0.0-10.7s: 2 sentence(s)
+      caption window 2/2 10.7-23.5s: 4 sentence(s)
+[captions] short_01: 6 cards
+      caption window 1/3 0.0-8.1s: 1 sentence(s)
+      caption window 2/3 8.1-16.5s: 1 sentence(s)
+      caption window 3/3 16.5-26.5s: 2 sentence(s)
+[captions] short_02: 4 cards
+      caption window 1/3 0.0-12.7s: 6 sentence(s)
+      caption window 2/3 12.7-21.2s: 3 sentence(s)
+      caption window 3/3 21.2-34.5s: 3 sentence(s)
+[captions] short_03: 12 cards
+      caption window 1/4 0.0-11.3s: 2 sentence(s)
+      caption window 2/4 11.3-21.1s: 2 sentence(s)
+      caption window 3/4 21.1-34.0s: 4 sentence(s)
+      caption window 4/4 34.0-44.5s: 5 sentence(s)
+[captions] short_04: 13 cards
+      caption window 1/4 0.0-10.5s: 2 sentence(s)
+      gemini-audio: rate limited, retrying in 10s (1/6)
+      caption window 2/4 10.5-19.4s: 2 sentence(s)
+      caption window 3/4 19.4-26.6s: 1 sentence(s)
+      gemini-audio: rate limited, retrying in 10s (1/6)
+      caption window 4/4 26.6-37.5s: 2 sentence(s)
+[captions] short_05: 7 cards
+[music] short_01: solemn in D, 60 bpm, -29 dB  - The preacher speaks with a serious, commanding tone about total surren
+[render] short_01_final.mp4 ok
+[music] short_02: worship in G, 68 bpm, -28 dB  - The preacher is describing the awe-inspiring creation out of nothing, 
+[render] short_02_final.mp4 ok
+[music] short_03: reflective in A, 60 bpm, -30 dB  - The preacher is posing a thoughtful, existential question about human 
+[render] short_03_final.mp4 ok
+[music] short_04: hopeful in D, 68 bpm, -27 dB  - The message emphasizes assurance, courage, and unwavering joy even in 
+[render] short_04_final.mp4 ok
+[music] short_05: worship in G, 68 bpm, -26 dB  - The speaker passionately connects God's absolute sovereignty with His 
+[render] short_05_final.mp4 ok
+[done] 5/5 shorts in G:\sridhar-shorts\2zAvzE27_qE_sovereign_god_vinakamumdee

@@ -1,0 +1,30 @@
+[probe] 🛑 Sovereign God || వినకముందే సమ్మతించమంటున్నాడు, ఎందుకు❓  (69 min, VIZAG BIBLE CHURCH)
+[probe] folder G:\sridhar-shorts\2zAvzE27_qE_sovereign_god_vinakamumdee
+[download] video.mp4 already present
+[download] 1920x1080  01:09:24
+  cached audio: audio.wav
+[model] using gemini-3.5-flash-lite
+  cached transcript: 727 segments
+[transcribe] 727 segments
+727 segments, claims complete=True, engine gemini-3.5-flash-lite
+audio 01:09:24, transcript ends 01:09:18
+
+no unexplained stretch of 30s or more
+[coverage] transcript complete and gap-free: 727 segments
+[pick] 5 existing pick(s) reused
+[pick] 1. 00:02:45-00:03:08 (24s) score 9.0  ముందు మాట వినాలా? సమ్మతించాలా?
+[pick] 2. 00:15:26-00:15:52 (26s) score 9.0  సృష్టించడం అంటే ఏమిటి?
+[pick] 3. 00:23:07-00:23:41 (34s) score 9.0  ఇంతకీ మీరు ఎక్కడి నుంచి వచ్చారు?
+[pick] 4. 01:06:36-01:07:20 (44s) score 10.0  శ్రమలోనూ చిరునవ్వు చెరగకూడదు
+[pick] 5. 01:08:40-01:09:17 (38s) score 10.0  దేవుని సర్వాధికారానికి లోబడండి
+[music] short_01: solemn in D, 60 bpm, -29 dB  - The preacher speaks with a serious, commanding tone about total surren
+[render] short_01_final.mp4 ok
+[music] short_02: worship in G, 68 bpm, -28 dB  - The preacher is describing the awe-inspiring creation out of nothing, 
+[render] short_02_final.mp4 ok
+[music] short_03: reflective in A, 60 bpm, -30 dB  - The preacher is posing a thoughtful, existential question about human 
+[render] short_03_final.mp4 ok
+[music] short_04: hopeful in D, 68 bpm, -27 dB  - The message emphasizes assurance, courage, and unwavering joy even in 
+[render] short_04_final.mp4 ok
+[music] short_05: worship in G, 68 bpm, -26 dB  - The speaker passionately connects God's absolute sovereignty with His 
+[render] short_05_final.mp4 ok
+[done] 5/5 shorts in G:\sridhar-shorts\2zAvzE27_qE_sovereign_god_vinakamumdee
